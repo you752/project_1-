@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    /* font-family: 'Poppins', sans-serif; */
+}
+:root {
+    --dark-gray: #1E1E1E;
+    --white: #FFFFFF;
+    --light-gray: #C7C7C7;
+    --dark-teal: #2E6E63;
+    --mint-green: #5DD0AE;
+
+  }
+  
+  
+header{
+    background: url(/img/Frame3.8e2fc3be2c54126b0ff1.png) no-repeat center center;
+    background-size: cover;
+    padding: 20px 0;
+    height: 100vh;
+}
+nav a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 17px;
+    /* font-weight: bold; */
+    padding: 10px 20px;
+}
+nav a:hover{
+    color: var(--mint-green);
+}
+ul{
+    list-style: none;
+}
+li{
+    display: inline-block;
+    margin-right: 20px;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0;
+}
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    /* display: flex; */
+
+    justify-content: start;
+    align-items: center;
+    margin-top: 70px;
+    margin-left: 30px;
+}
+.logo img{
+    width: 550px;
+    height: 100%;
+}
+.logo h2{
+    font-size: 50px;
+    color: #fff;
+    margin-top: 20px;
+    font-family: var(--font-secondary);
+}
+.logo h4{
+    font-size: 28px;
+    color:var(--mint-green);
+
+}
+.about{
+    height: 100vh;
+    background-color: #fff;
+
+}
+.about .title{
+font-size: 40px;
+text-align: center;
+padding: 30px;
+}
+.card-title{
+    font-weight: bold;
+    font-size: 20px;
+    padding: 50px;
+}
+.card{
+border: transparent;
+}
+.card-text{
+    font-weight: 500;
+}
+.aa{
+    margin-bottom:20px ;
+}
+.contant{
+    height: 100vh;
+    background-color: #fff;
+
+}
+.contant .title{
+    font-size: 40px;
+    text-align: center;
+    padding: 30px;
+}
+input{
+    width: 900px;
+    height: 50px;
+    
+}
+.w{
+    margin: 15px 0;
+    margin-left: 120px;
+}
+.w h5{
+    color: #2E6E63;
+    font-weight: bold;
+}
+.rt a{
+    text-decoration: none;
+    color:#fff;
+    background-color: #2E6E63;
+    font-size: 17px;
+    /* font-weight: bold; */
+    padding: 10px 20px;
+    margin-left:120px ;
+    
+}
+footer{
+    background: url(../img/footerBGImg.0e129a178f09ade02389.png) no-repeat center center;
+    background-size: cover;
+height: 250px;
+}
